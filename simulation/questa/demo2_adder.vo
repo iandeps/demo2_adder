@@ -17,7 +17,7 @@
 // PROGRAM "Quartus Prime"
 // VERSION "Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition"
 
-// DATE "04/19/2026 22:21:42"
+// DATE "04/19/2026 22:41:16"
 
 // 
 // Device: Altera EP4CE115F29C7 Package FBGA780
@@ -65,8 +65,8 @@ wire \cout~output_o ;
 wire \B~input_o ;
 wire \A~input_o ;
 wire \cin~input_o ;
-wire \u2~0_combout ;
-wire \u5~0_combout ;
+wire \sum~0_combout ;
+wire \cout~0_combout ;
 
 
 hard_block auto_generated_inst(
@@ -76,7 +76,7 @@ hard_block auto_generated_inst(
 
 // Location: IOOBUF_X0_Y28_N16
 cycloneive_io_obuf \sum~output (
-	.i(\u2~0_combout ),
+	.i(\sum~0_combout ),
 	.oe(vcc),
 	.seriesterminationcontrol(16'b0000000000000000),
 	.devoe(devoe),
@@ -89,7 +89,7 @@ defparam \sum~output .open_drain_output = "false";
 
 // Location: IOOBUF_X0_Y28_N23
 cycloneive_io_obuf \cout~output (
-	.i(\u5~0_combout ),
+	.i(\cout~0_combout ),
 	.oe(vcc),
 	.seriesterminationcontrol(16'b0000000000000000),
 	.devoe(devoe),
@@ -131,37 +131,37 @@ defparam \cin~input .simulate_z_as = "z";
 // synopsys translate_on
 
 // Location: LCCOMB_X1_Y29_N16
-cycloneive_lcell_comb \u2~0 (
+cycloneive_lcell_comb \sum~0 (
 // Equation(s):
-// \u2~0_combout  = \B~input_o  $ (\A~input_o  $ (\cin~input_o ))
+// \sum~0_combout  = \B~input_o  $ (\A~input_o  $ (\cin~input_o ))
 
 	.dataa(\B~input_o ),
 	.datab(\A~input_o ),
 	.datac(gnd),
 	.datad(\cin~input_o ),
 	.cin(gnd),
-	.combout(\u2~0_combout ),
+	.combout(\sum~0_combout ),
 	.cout());
 // synopsys translate_off
-defparam \u2~0 .lut_mask = 16'h9966;
-defparam \u2~0 .sum_lutc_input = "datac";
+defparam \sum~0 .lut_mask = 16'h9966;
+defparam \sum~0 .sum_lutc_input = "datac";
 // synopsys translate_on
 
 // Location: LCCOMB_X1_Y29_N18
-cycloneive_lcell_comb \u5~0 (
+cycloneive_lcell_comb \cout~0 (
 // Equation(s):
-// \u5~0_combout  = (\B~input_o  & ((\A~input_o ) # (\cin~input_o ))) # (!\B~input_o  & (\A~input_o  & \cin~input_o ))
+// \cout~0_combout  = (\B~input_o  & ((\A~input_o ) # (\cin~input_o ))) # (!\B~input_o  & (\A~input_o  & \cin~input_o ))
 
 	.dataa(\B~input_o ),
 	.datab(\A~input_o ),
 	.datac(gnd),
 	.datad(\cin~input_o ),
 	.cin(gnd),
-	.combout(\u5~0_combout ),
+	.combout(\cout~0_combout ),
 	.cout());
 // synopsys translate_off
-defparam \u5~0 .lut_mask = 16'hEE88;
-defparam \u5~0 .sum_lutc_input = "datac";
+defparam \cout~0 .lut_mask = 16'hEE88;
+defparam \cout~0 .sum_lutc_input = "datac";
 // synopsys translate_on
 
 assign sum = \sum~output_o ;

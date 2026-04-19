@@ -1,5 +1,5 @@
 Fitter report for demo2_adder
-Sun Apr 19 22:21:34 2026
+Sun Apr 19 22:41:08 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -63,7 +63,7 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Fitter Summary                                                                       ;
 +------------------------------------+-------------------------------------------------+
-; Fitter Status                      ; Successful - Sun Apr 19 22:21:34 2026           ;
+; Fitter Status                      ; Successful - Sun Apr 19 22:41:08 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; demo2_adder                                     ;
 ; Top-level Entity Name              ; demo2_adder                                     ;
@@ -197,7 +197,7 @@ on the Quartus Prime software download page.
 +--------------+
 ; Pin-Out File ;
 +--------------+
-The pin-out file can be found in D:/FPGA_demo/T09/output_files/demo2_adder.pin.
+The pin-out file can be found in D:/FPGA_demo/T09/demo2_adder/output_files/demo2_adder.pin.
 
 
 +---------------------------------------------------------------------+
@@ -1216,14 +1216,14 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; Source Pin / Fanout ; Pad To Core Index ; Setting ;
 +---------------------+-------------------+---------+
 ; A                   ;                   ;         ;
-;      - u2~0         ; 0                 ; 6       ;
-;      - u5~0         ; 0                 ; 6       ;
+;      - sum~0        ; 0                 ; 6       ;
+;      - cout~0       ; 0                 ; 6       ;
 ; B                   ;                   ;         ;
-;      - u2~0         ; 0                 ; 6       ;
-;      - u5~0         ; 0                 ; 6       ;
+;      - sum~0        ; 0                 ; 6       ;
+;      - cout~0       ; 0                 ; 6       ;
 ; cin                 ;                   ;         ;
-;      - u2~0         ; 1                 ; 6       ;
-;      - u5~0         ; 1                 ; 6       ;
+;      - sum~0        ; 1                 ; 6       ;
+;      - cout~0       ; 1                 ; 6       ;
 +---------------------+-------------------+---------+
 
 
@@ -1457,7 +1457,7 @@ Info (176215): I/O bank details before I/O pin placement
         Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  57 pins available
         Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  72 pins available
         Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
-Info (171121): Fitter preparation operations ending: elapsed time is 00:00:00
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
 Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
 Info (170189): Fitter placement preparation operations beginning
 Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
@@ -1471,23 +1471,23 @@ Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were
     Info (170201): Optimizations that may affect the design's routability were skipped
     Info (170200): Optimizations that may affect the design's timing were skipped
 Info (170194): Fitter routing operations ending: elapsed time is 00:00:00
-Info (11888): Total time spent on timing analysis during the Fitter is 0.11 seconds.
+Info (11888): Total time spent on timing analysis during the Fitter is 0.12 seconds.
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
-Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:00
-Info (144001): Generated suppressed messages file D:/FPGA_demo/T09/output_files/demo2_adder.fit.smsg
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
+Info (144001): Generated suppressed messages file D:/FPGA_demo/T09/demo2_adder/output_files/demo2_adder.fit.smsg
 Info: Quartus Prime Fitter was successful. 0 errors, 6 warnings
     Info: Peak virtual memory: 6838 megabytes
-    Info: Processing ended: Sun Apr 19 22:21:35 2026
-    Info: Elapsed time: 00:00:08
-    Info: Total CPU time (on all processors): 00:00:15
+    Info: Processing ended: Sun Apr 19 22:41:08 2026
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:16
 
 
 +----------------------------+
 ; Fitter Suppressed Messages ;
 +----------------------------+
-The suppressed messages can be found in D:/FPGA_demo/T09/output_files/demo2_adder.fit.smsg.
+The suppressed messages can be found in D:/FPGA_demo/T09/demo2_adder/output_files/demo2_adder.fit.smsg.
 
 
